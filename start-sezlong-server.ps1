@@ -4,6 +4,7 @@ $AppDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Port = 8000
 $BindAddress = "0.0.0.0"
 $LogFile = Join-Path $AppDir "server.log"
+$Requirements = Join-Path $AppDir "requirements.txt"
 
 Set-Location $AppDir
 
@@ -42,9 +43,16 @@ if (-not $Python) {
     try {
       $version = & $PyLauncher.Source -3 --version 2>&1
       if ($LASTEXITCODE -eq 0 -and "$version" -match "Python 3") {
-        "[$(Get-Date -Format s)] Starting shared data server with py launcher on $BindAddress`:$Port" | Add-Content -Path $LogFile
+        "[$(Get-Date -Format s)] Preparing Django app with py launcher" | Add-Content -Path $LogFile
+        & $PyLauncher.Source -3 -m pip install -r $Requirements *> $LogFile
+        & $PyLauncher.Source -3 manage.py migrate --noinput *> $LogFile
+        & $PyLauncher.Source -3 manage.py ensure_default_auth *> $LogFile
+        if (Test-Path (Join-Path $AppDir "data.json")) {
+          & $PyLauncher.Source -3 manage.py import_data_json --replace *> $LogFile
+        }
+        "[$(Get-Date -Format s)] Starting Django server with py launcher on $BindAddress`:$Port" | Add-Content -Path $LogFile
         Start-Process -FilePath $PyLauncher.Source `
-          -ArgumentList @("-3", "server.py") `
+          -ArgumentList @("-3", "manage.py", "runserver", "$BindAddress`:$Port") `
           -WorkingDirectory $AppDir `
           -WindowStyle Hidden
         exit 0
@@ -60,8 +68,16 @@ if (-not $Python) {
   throw "Python 3 bulunamadi. Yeni bilgisayara Python 3 kurun."
 }
 
-"[$(Get-Date -Format s)] Starting shared data server with $Python on $BindAddress`:$Port" | Add-Content -Path $LogFile
+"[$(Get-Date -Format s)] Preparing Django app with $Python" | Add-Content -Path $LogFile
+& $Python -m pip install -r $Requirements *> $LogFile
+& $Python manage.py migrate --noinput *> $LogFile
+& $Python manage.py ensure_default_auth *> $LogFile
+if (Test-Path (Join-Path $AppDir "data.json")) {
+  & $Python manage.py import_data_json --replace *> $LogFile
+}
+
+"[$(Get-Date -Format s)] Starting Django server with $Python on $BindAddress`:$Port" | Add-Content -Path $LogFile
 Start-Process -FilePath $Python `
-  -ArgumentList @("server.py") `
+  -ArgumentList @("manage.py", "runserver", "$BindAddress`:$Port") `
   -WorkingDirectory $AppDir `
   -WindowStyle Hidden

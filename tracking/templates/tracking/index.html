@@ -1,0 +1,144 @@
+{% load static %}
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sezlong Takip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'tracking/styles.css' %}?v=16">
+</head>
+<body class="locked">
+  <section class="login-view" id="loginView">
+    <form class="login-card" id="loginForm">
+      <p class="eyebrow">Yetkili Girisi</p>
+      <h1>Sezlong Takip</h1>
+      <label>
+        Kullanici adi
+        <input name="username" type="text" autocomplete="username" required>
+      </label>
+      <label>
+        Sifre
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p class="login-error" id="loginError" role="alert"></p>
+      <button class="action-button" type="submit">Giris Yap</button>
+    </form>
+  </section>
+
+  <main class="app-shell">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">Sahil Operasyonu</p>
+        <h1>Sezlong Takip</h1>
+      </div>
+      <div class="top-actions">
+        <div class="date-pill" id="todayLabel"></div>
+        <a class="ghost-button compact admin-link" id="adminPanelLink" href="/admin/">Admin Panel</a>
+        <button class="ghost-button compact" id="logoutButton" type="button">Cikis</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Ozet">
+      <article class="metric">
+        <span>Toplam Sezlong</span>
+        <strong id="totalCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Odeme Alinan</span>
+        <strong id="paidCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Musait</span>
+        <strong id="availableCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Gunluk Gelir</span>
+        <strong id="revenueTotal">TL 0</strong>
+      </article>
+    </section>
+
+    <section class="workspace">
+      <aside class="control-panel">
+        <div class="panel-block">
+          <label for="searchInput">Ara</label>
+          <input id="searchInput" type="search" placeholder="Sezlong numarasi veya odeme">
+        </div>
+
+        <div class="panel-block">
+          <span class="label">Hizli Islemler</span>
+          <button class="action-button" id="addRowButton" type="button">Sira Ekle</button>
+          <button class="ghost-button" id="reportButton" type="button">Gun Sonu Raporu</button>
+        </div>
+      </aside>
+
+      <section class="map-panel">
+        <div class="map-header">
+          <div>
+            <h2>Plaj Yerlesimi</h2>
+            <p id="visibleCount">0 sezlong goruntuleniyor</p>
+          </div>
+          <button class="ghost-button compact" id="clearSelectionButton" type="button">Secimi Temizle</button>
+        </div>
+        <div class="sunbed-grid" id="sunbedGrid" aria-label="Sezlong listesi"></div>
+      </section>
+
+      <aside class="detail-panel" id="detailPanel">
+        <div class="empty-state">
+          <strong>Bir sezlong sec</strong>
+          <p>Odeme tutarini buradan guncelle.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <section class="report-modal" id="reportModal" aria-hidden="true">
+    <div class="report-dialog" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+      <div class="report-header">
+        <div>
+          <p class="eyebrow">Gun Sonu</p>
+          <h2 id="reportTitle">Rapor</h2>
+        </div>
+        <div class="report-tools">
+          <label>
+            Tarih
+            <select id="reportDateSelect"></select>
+          </label>
+          <button class="ghost-button compact" id="closeReportButton" type="button">Kapat</button>
+        </div>
+      </div>
+      <div class="report-body" id="reportBody"></div>
+      <div class="report-actions">
+        <button class="ghost-button" id="printReportButton" type="button">Yazdir</button>
+        <button class="ghost-button" id="downloadCsvButton" type="button">CSV Indir</button>
+        <button class="action-button" id="downloadPdfButton" type="button">PDF Indir</button>
+      </div>
+    </div>
+  </section>
+
+  <template id="detailTemplate">
+    <form class="detail-form">
+      <div class="detail-title">
+        <div>
+          <span class="eyebrow">Secili Sezlong</span>
+          <h2></h2>
+        </div>
+      </div>
+
+      <label>
+        Odeme tutari
+        <input name="price" type="number" min="0" step="10">
+      </label>
+
+      <div class="detail-actions">
+        <button class="action-button" type="submit">Kaydet</button>
+        <button class="ghost-button" type="button" data-clear>Temizle</button>
+      </div>
+    </form>
+  </template>
+
+  <script src="{% static 'tracking/app.js' %}?v=16"></script>
+</body>
+</html>
