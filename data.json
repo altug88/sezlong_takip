@@ -1,0 +1,619 @@
+{
+  "currentDate": "2026-05-08",
+  "days": {
+    "2026-05-08": [
+      {
+        "id": "214d297b-545b-49f4-b600-688a9084394a",
+        "number": 1,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "6f26bca1-50d0-4b0b-8b24-1d2a415bff19",
+        "number": 2,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "7ddd67cc-55af-47e9-926f-718e617b29ce",
+        "number": 3,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "dee942c7-9ff9-40de-872f-4ebe33beb771",
+        "number": 4,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "883ddba7-9b22-454e-b890-e19daf0ba3e2",
+        "number": 5,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "05f9095c-d0d8-4702-95b3-c96e59cbc908",
+        "number": 6,
+        "row": 1,
+        "sales": []
+      },
+      {
+        "id": "c7143edb-80b7-4daa-a7c2-50674c295452",
+        "number": 7,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "25a0f3c0-9575-4121-9bc5-6bdc591a9f9e",
+        "number": 8,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "ce482091-2a13-427d-95fe-1c21e2fb7cec",
+        "number": 9,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "9a153ccd-3e86-45f0-a0ae-f9fed698c9ea",
+        "number": 10,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "01c5251d-23dd-45e8-84a0-9ab65aaeec95",
+        "number": 11,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "1b66e293-3e38-4ce9-967a-041fbbb8d8b7",
+        "number": 12,
+        "row": 2,
+        "sales": []
+      },
+      {
+        "id": "0bd5f8ab-9f62-4871-93ac-496502df541a",
+        "number": 13,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "22506341-bfe8-41ec-8b9e-723a19a2e923",
+        "number": 14,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "bc8bccdf-57e3-4bcb-9faf-e6ab3c176d14",
+        "number": 15,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "00919bd3-8598-47cb-89ad-1ff803d37c50",
+        "number": 16,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "64c1d847-623b-4d82-afdd-b2608f4cd825",
+        "number": 17,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "5ba0bf0c-401c-4dda-9e69-3d979268559f",
+        "number": 18,
+        "row": 3,
+        "sales": []
+      },
+      {
+        "id": "30efeb54-a46d-4789-bbbd-c5fcf1d95ec6",
+        "number": 19,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "1aa0254f-3f15-45d5-b6e2-f4a5fe79bf21",
+        "number": 20,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "224f096a-d368-4cad-90d4-437959b25709",
+        "number": 21,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "5cad45a5-10d0-4523-9063-c80aabbcbcad",
+        "number": 22,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "a031c039-0dc4-40fc-b9e2-97f349e47d2f",
+        "number": 23,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "b461586e-4500-4723-a14c-b362c30c8365",
+        "number": 24,
+        "row": 4,
+        "sales": []
+      },
+      {
+        "id": "8669e3f5-f21e-4dce-afbd-d2fe2eca8d88",
+        "number": 25,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "d137e5fe-645c-480a-b775-e75ee861a29a",
+        "number": 26,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "eba1e13b-49b4-4d27-852a-0e113b2a2cd8",
+        "number": 27,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "109f6cda-37f2-4063-b4b6-e4d87db6e070",
+        "number": 28,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "89c9cdbc-162b-4c69-8449-245089613656",
+        "number": 29,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "5771da35-785b-44e7-8b7f-d52cafca03e3",
+        "number": 30,
+        "row": 5,
+        "sales": []
+      },
+      {
+        "id": "1ea8a9a7-dd6e-4301-b59b-1ddd19e7fc21",
+        "number": 31,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "64c099fe-e88e-4f9b-ad3e-172c4be3b022",
+        "number": 32,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "03ec7de1-0e0f-43ba-9f76-54ce78816162",
+        "number": 33,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "a4ffa8f8-d50a-46f3-968c-5cea08fccd78",
+        "number": 34,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "d76766a4-7045-41d0-9ded-cf6af34bf0e1",
+        "number": 35,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "9f70c7c4-a882-4484-9908-e49596c7bae6",
+        "number": 36,
+        "row": 6,
+        "sales": []
+      },
+      {
+        "id": "563b2a47-2c40-4a77-8a5b-36a4c40bafec",
+        "number": 37,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "8d7b8c19-e487-4835-8b12-e24c28f3e527",
+        "number": 38,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "210a92eb-4fd0-4136-8cfa-ed75e1455988",
+        "number": 39,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "44a13d76-cc55-4408-a1e8-b596db411c2e",
+        "number": 40,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "0e7e2884-5663-45fb-b361-55a901312683",
+        "number": 41,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "fd1d1ff0-5aa4-4643-99ed-375585fb885b",
+        "number": 42,
+        "row": 7,
+        "sales": []
+      },
+      {
+        "id": "0872aeb7-cce7-4b1b-aa3a-8197b2bbc799",
+        "number": 43,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "b70c07b1-0759-4639-b5e7-e672eef14574",
+        "number": 44,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "74fe0658-9f72-41d7-9697-26c2853c9b8d",
+        "number": 45,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "5952af55-580e-45aa-b5c1-57c4f3f54a98",
+        "number": 46,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "110ef775-5f31-47e8-8f08-625cab292372",
+        "number": 47,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "8af0a31d-3139-480b-a023-947ab357b7b9",
+        "number": 48,
+        "row": 8,
+        "sales": []
+      },
+      {
+        "id": "e26f5161-db79-4768-b324-6a3847dce8a6",
+        "number": 49,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "97a75a4f-775e-4389-b8b8-2b3d9e0f4d93",
+        "number": 50,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "634a9095-c01c-4fd4-bc32-55d2ac3c1663",
+        "number": 51,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "b531a427-256b-41f1-a8b8-7468d55b0b89",
+        "number": 52,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "9355a3e3-0246-4c4e-98a7-7f3e08663987",
+        "number": 53,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "8c4eda93-107e-4fe9-83b0-fab0567b53cb",
+        "number": 54,
+        "row": 9,
+        "sales": []
+      },
+      {
+        "id": "f4464ed2-8e60-4048-a3ce-e85f103a42e7",
+        "number": 55,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "f2821ff2-1a1d-4b7f-aece-5cda1658c4f2",
+        "number": 56,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "a80cf2e8-998c-4388-8de2-cb6a5731b4e1",
+        "number": 57,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "212cb53b-4a7a-4d4e-9479-2ff53a845242",
+        "number": 58,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "e632f4d4-0dd3-4e81-b3ea-0211ed3908cc",
+        "number": 59,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "366b05bf-6efe-4427-a77b-424c64f40575",
+        "number": 60,
+        "row": 10,
+        "sales": []
+      },
+      {
+        "id": "e02c5cff-699d-4dbb-8382-5082a5734ff5",
+        "number": 61,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "34466a89-0d60-4cd4-9514-3d4237700177",
+        "number": 62,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "68e6f211-a70d-4128-869e-a381ba559d05",
+        "number": 63,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "06a84e96-84f1-4395-bddd-ad913131d00e",
+        "number": 64,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "2d2205dd-f342-4354-b5d5-8625befdacfa",
+        "number": 65,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "d7b81d49-4295-4bf6-a00d-4c9f88de069e",
+        "number": 66,
+        "row": 11,
+        "sales": []
+      },
+      {
+        "id": "39da9291-0b9a-4058-b832-cdbcd7f66430",
+        "number": 67,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "79e23f33-1302-4744-b4cd-7af6251486f2",
+        "number": 68,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "0cf15172-04ce-4ab9-bbf6-73c2db34a4b4",
+        "number": 69,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "8f3c6ac7-c640-428f-a80d-aa9aaee15a1b",
+        "number": 70,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "a39cbfbb-076b-4823-b85b-8efa9360aca3",
+        "number": 71,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "2105818b-48eb-4d56-94d2-75c2f21b573e",
+        "number": 72,
+        "row": 12,
+        "sales": []
+      },
+      {
+        "id": "85039b04-fac3-4fa4-9e8d-29a63e7fd71d",
+        "number": 73,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "1b5621fd-d002-42e1-ad72-ed042d3f33bb",
+        "number": 74,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "715afc26-04f1-404d-9ff7-41d6865f183f",
+        "number": 75,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "956c1a72-6b8d-4899-987e-42d62b1d1b35",
+        "number": 76,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "636b4335-48a3-43d4-8910-5a85b011836f",
+        "number": 77,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "da864954-4720-42be-a529-f540f8b35d9a",
+        "number": 78,
+        "row": 13,
+        "sales": []
+      },
+      {
+        "id": "c276a052-6aa5-4b2f-880e-3540dfe01019",
+        "number": 79,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "253e1f9a-00c6-4cd1-b3ab-4f37d2365c4c",
+        "number": 80,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "9445c476-a76d-4652-aebe-0be9939d3ed5",
+        "number": 81,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "63c41bfb-1709-4e97-a38e-5c5c6890ef1a",
+        "number": 82,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "da42def7-11b8-4299-9416-d75f76c10e36",
+        "number": 83,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "7657112e-fda2-4a47-bec3-8d8960aaf001",
+        "number": 84,
+        "row": 14,
+        "sales": []
+      },
+      {
+        "id": "3bde3cce-7656-41ca-8f57-ad8a8bba4520",
+        "number": 85,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "8aa19a07-89e8-4ce9-bf15-9ac85bdc5fa9",
+        "number": 86,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "577f2c57-1860-48ab-9e5d-fcf132b38f95",
+        "number": 87,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "69e64dd6-9fe6-426d-b2c3-d9e7402b849f",
+        "number": 88,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "fa7c549e-f7c8-4f17-97a5-ca640a8f5072",
+        "number": 89,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "fc5e320b-2413-4971-b3c8-056336e9a608",
+        "number": 90,
+        "row": 15,
+        "sales": []
+      },
+      {
+        "id": "c4644786-0f48-444a-b0d0-01c69b851b47",
+        "number": 91,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "40b5455e-03b9-4f86-83ac-f700bea7eba5",
+        "number": 92,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "9ba6ce7d-6ce4-4e4d-af31-38fef524ce95",
+        "number": 93,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "8a41729a-3b70-43e6-b40d-d7df06ec72bc",
+        "number": 94,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "42518284-2b4c-46a3-9e72-884208c774d2",
+        "number": 95,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "4048310a-9ddf-4652-bc65-64153000cdc5",
+        "number": 96,
+        "row": 16,
+        "sales": []
+      },
+      {
+        "id": "44489530-a802-40c6-bce1-a5184fcdb78f",
+        "number": 97,
+        "row": 17,
+        "sales": []
+      },
+      {
+        "id": "52625e5e-5382-4471-894b-a0b74c339427",
+        "number": 98,
+        "row": 17,
+        "sales": []
+      },
+      {
+        "id": "2cf404a2-7675-4b4f-a791-31da77afc2e7",
+        "number": 99,
+        "row": 17,
+        "sales": []
+      },
+      {
+        "id": "fd717dd9-ecae-4e6a-b781-025be611a893",
+        "number": 100,
+        "row": 17,
+        "sales": []
+      },
+      {
+        "id": "d4c99a1a-a13d-4118-9ff4-b799a49a0417",
+        "number": 101,
+        "row": 17,
+        "sales": []
+      },
+      {
+        "id": "52b1b8fc-8849-4728-829c-89936c8df9d0",
+        "number": 102,
+        "row": 17,
+        "sales": []
+      }
+    ]
+  }
+}

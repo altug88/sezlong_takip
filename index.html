@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sezlong Takip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=15">
+</head>
+<body class="locked">
+  <section class="login-view" id="loginView">
+    <form class="login-card" id="loginForm">
+      <p class="eyebrow">Yetkili Girişi</p>
+      <h1>Sezlong Takip</h1>
+      <label>
+        Kullanıcı adı
+        <input name="username" type="text" autocomplete="username" required>
+      </label>
+      <label>
+        Şifre
+        <input name="password" type="password" autocomplete="current-password" required>
+      </label>
+      <p class="login-error" id="loginError" role="alert"></p>
+      <button class="action-button" type="submit">Giriş Yap</button>
+    </form>
+  </section>
+
+  <main class="app-shell">
+    <section class="topbar">
+      <div>
+        <p class="eyebrow">Sahil Operasyonu</p>
+        <h1>Sezlong Takip</h1>
+      </div>
+      <div class="top-actions">
+        <div class="date-pill" id="todayLabel"></div>
+        <button class="ghost-button compact" id="logoutButton" type="button">Çıkış</button>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Özet">
+      <article class="metric">
+        <span>Toplam Sezlong</span>
+        <strong id="totalCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Ödeme Alınan</span>
+        <strong id="paidCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Müsait</span>
+        <strong id="availableCount">0</strong>
+      </article>
+      <article class="metric">
+        <span>Günlük Gelir</span>
+        <strong id="revenueTotal">₺0</strong>
+      </article>
+    </section>
+
+    <section class="workspace">
+      <aside class="control-panel">
+        <div class="panel-block">
+          <label for="searchInput">Ara</label>
+          <input id="searchInput" type="search" placeholder="Sezlong numarası veya ödeme">
+        </div>
+
+        <div class="panel-block">
+          <span class="label">Hızlı İşlemler</span>
+          <button class="action-button" id="addRowButton" type="button">Sıra Ekle</button>
+          <button class="ghost-button" id="reportButton" type="button">Gün Sonu Raporu</button>
+        </div>
+      </aside>
+
+      <section class="map-panel">
+        <div class="map-header">
+          <div>
+            <h2>Plaj Yerleşimi</h2>
+            <p id="visibleCount">0 sezlong görüntüleniyor</p>
+          </div>
+          <button class="ghost-button compact" id="clearSelectionButton" type="button">Seçimi Temizle</button>
+        </div>
+        <div class="sunbed-grid" id="sunbedGrid" aria-label="Sezlong listesi"></div>
+      </section>
+
+      <aside class="detail-panel" id="detailPanel">
+        <div class="empty-state">
+          <strong>Bir sezlong seç</strong>
+          <p>Ödeme tutarını buradan güncelle.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <section class="report-modal" id="reportModal" aria-hidden="true">
+    <div class="report-dialog" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+      <div class="report-header">
+        <div>
+          <p class="eyebrow">Gün Sonu</p>
+          <h2 id="reportTitle">Rapor</h2>
+        </div>
+        <div class="report-tools">
+          <label>
+            Tarih
+            <select id="reportDateSelect"></select>
+          </label>
+          <button class="ghost-button compact" id="closeReportButton" type="button">Kapat</button>
+        </div>
+      </div>
+      <div class="report-body" id="reportBody"></div>
+      <div class="report-actions">
+        <button class="ghost-button" id="printReportButton" type="button">Yazdır</button>
+        <button class="ghost-button" id="downloadCsvButton" type="button">CSV İndir</button>
+        <button class="action-button" id="downloadPdfButton" type="button">PDF İndir</button>
+      </div>
+    </div>
+  </section>
+
+  <template id="detailTemplate">
+    <form class="detail-form">
+      <div class="detail-title">
+        <div>
+          <span class="eyebrow">Seçili Sezlong</span>
+          <h2></h2>
+        </div>
+      </div>
+
+      <label>
+        Ödeme tutarı
+        <input name="price" type="number" min="0" step="10">
+      </label>
+
+      <div class="detail-actions">
+        <button class="action-button" type="submit">Kaydet</button>
+        <button class="ghost-button" type="button" data-clear>Temizle</button>
+      </div>
+    </form>
+  </template>
+
+  <script src="app.js?v=15"></script>
+</body>
+</html>
